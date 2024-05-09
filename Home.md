@@ -83,7 +83,7 @@ actions:
 
 The image below describes the S-Record partitionning: 
 
-[[https://github.com/MkSoft-MacLewis/Sym2srec/blob/master/sym2srec_partitionning.jpg|alt=SYM2SREC_PARTITIONNING]]
+[[https://github.com/MkSoft-MacLewis/Sym2srec/blob/master/sym2srec/img/sym2srec_partitionning.jpg|alt=SYM2SREC_PARTITIONNING]]
 
 The **SymbolsAreaHeader_t** structure is load at address $(**SYMBOL_BASE_ADDR**)
 .
