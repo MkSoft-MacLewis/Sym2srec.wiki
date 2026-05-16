@@ -115,7 +115,7 @@ S-Record file
     └── .gnuhash                   ← at gnuHashBaseAddr
 ```
 
-![S-Record layout](https://github.com/MkSoft-MacLewis/Sym2srec/raw/master/sym2srec/img/sym2srec_partitionning.jpg)
+![S-Record layout](https://github.com/EmbSoft3/Sym2srec/blob/main/sym2srec/img/sym2srec_partitionning.jpg)
 
 ---
 
